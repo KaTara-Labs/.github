@@ -16,7 +16,7 @@ An **offline chat log viewer, archiver and search app** for Firestorm chat logs.
 Place keepers, chat companions, in-world HUDs and scripts, creator helpers, and a few things that are just for fun. **Watch** or **star** this org: new projects show up here first.
 
 ### 🧭 House rules
-Your stuff stays yours (offline, no tracking) · your original files are never changed · plain words · made-up names only in our tests · open source (MIT) as each project is ready.
+Your stuff stays yours (offline, no tracking) · your original files are never changed · plain words · made-up names only in our tests · open source under the GNU GPL v3 (free to use and change, never to close up) as each project is ready.
 
 ### 🔐 Security
 Found something? Thank you! Once our repositories are public, please use GitHub's **private vulnerability reporting** (Security tab, then *Report a vulnerability*).
